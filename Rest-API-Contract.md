@@ -1,5 +1,6 @@
 # Get `sandwiches`
-return:
+returns:
+
     [
         {
             "id": "a UUID",
