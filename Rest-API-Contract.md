@@ -1,5 +1,25 @@
-# Get `sandwiches`
-returns:
+# Sandwiches
+
+## Post `/sandwich`
+### Request Body
+
+    {
+        "name": "Smoske",
+        "ingredients": "Kaas en Hesp",
+        "price": 3.50
+    }
+
+### Response Body
+
+    {
+        "id": "UUID",
+        "name": "Smoske",
+        "ingredients": "Kaas en Hesp",
+        "price": 3.50
+    }
+
+## Get `/sandwiches`
+### Response Body
 
     [
         {
@@ -15,3 +35,13 @@ returns:
             "price": 4.00
         }
     ]
+
+## Get `/sandwich/UUID`
+### Response Body
+
+    {
+        "id": "UUID",
+        "name": "Smoske",
+        "ingredients": "Kaas en Hesp",
+        "price": 3.50
+    }
