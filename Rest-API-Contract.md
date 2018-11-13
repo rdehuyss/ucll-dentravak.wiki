@@ -45,3 +45,22 @@
         "ingredients": "Kaas en Hesp",
         "price": 3.50
     }
+
+## Put `/sandwich/UUID`
+### Request Body
+
+    {
+        "id": "UUID",
+        "name": "Smoske",
+        "ingredients": "Kaas en Hesp",
+        "price": 3.50
+    }
+
+### Response Body
+
+    {
+        "id": "UUID",
+        "name": "Smoske",
+        "ingredients": "Kaas en Hesp",
+        "price": 3.50
+    }
