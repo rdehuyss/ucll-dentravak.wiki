@@ -64,3 +64,25 @@
         "ingredients": "Kaas en Hesp",
         "price": 3.50
     }
+
+
+# SandwichOrder
+## Post `/orders`
+### Request Body
+
+    {
+        "name": "Smoske",
+        "breadType": "boterhammekes",
+        "mobilePhone": "0487/123456"
+        "price": 3.50
+    }
+
+### Response Body
+
+    {
+        "id": "UUID",
+        "name": "Smoske",
+        "breadType": "boterhammekes",
+        "mobilePhone": "0487/123456"
+        "price": 3.50
+    }
