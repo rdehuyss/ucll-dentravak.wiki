@@ -1,6 +1,6 @@
 # Sandwiches
 
-## Post `/sandwich`
+## Post `/sandwiches`
 ### Request Body
 
     {
