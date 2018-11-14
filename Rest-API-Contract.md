@@ -36,7 +36,7 @@
         }
     ]
 
-## Get `/sandwich/UUID`
+## Get `/sandwiches/UUID`
 ### Response Body
 
     {
@@ -46,7 +46,7 @@
         "price": 3.50
     }
 
-## Put `/sandwich/UUID`
+## Put `/sandwiches/UUID`
 ### Request Body
 
     {
@@ -71,18 +71,38 @@
 ### Request Body
 
     {
+        "sandwichId": "the sandwich UUID",
         "name": "Smoske",
-        "breadType": "boterhammekes",
-        "mobilePhone": "0487/123456"
-        "price": 3.50
+        "breadType": "Boterhammekes",
+        "price": 3.5,
+        "mobilePhoneNumber": "0487\/123456"
     }
 
 ### Response Body
 
     {
-        "id": "UUID",
+        "id": "a UUID",
+        "sandwichId": "the sandwich UUID",
         "name": "Smoske",
-        "breadType": "boterhammekes",
-        "mobilePhone": "0487/123456"
-        "price": 3.50
+        "breadType": "Boterhammekes",
+        "creationDate": "2018-11-14T14:33:24.872",
+        "price": 3.5,
+        "mobilePhoneNumber": "0487\/123456"
     }
+
+## GET `/orders?date=20181114`
+Returns only the orders of 14 november 2018
+### Response Body
+
+[
+    {
+        "id": "a UUID",
+        "sandwichId": "the sandwich UUID",
+        "name": "Smoske",
+        "breadType": "Boterhammekes",
+        "creationDate": "2018-11-14T14:33:24.872",
+        "price": 3.5,
+        "mobilePhoneNumber": "0487\/123456"
+    }
+]
+
