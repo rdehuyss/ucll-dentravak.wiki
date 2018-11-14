@@ -90,7 +90,7 @@
         "mobilePhoneNumber": "0487\/123456"
     }
 
-## GET `/orders?date=20181114`
+## GET `/orders?date=2018-11-14`
 Returns only the orders of 14 november 2018
 ### Response Body
 
