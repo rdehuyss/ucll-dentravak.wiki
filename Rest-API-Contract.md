@@ -73,7 +73,7 @@
     {
         "sandwichId": "the sandwich UUID",
         "name": "Smoske",
-        "breadType": "Boterhammekes",
+        "breadType": "BOTERHAMMEKES",
         "price": 3.5,
         "mobilePhoneNumber": "0487\/123456"
     }
@@ -84,7 +84,7 @@
         "id": "a UUID",
         "sandwichId": "the sandwich UUID",
         "name": "Smoske",
-        "breadType": "Boterhammekes",
+        "breadType": "BOTERHAMMEKES",
         "creationDate": "2018-11-14T14:33:24.872",
         "price": 3.5,
         "mobilePhoneNumber": "0487\/123456"
@@ -99,7 +99,7 @@ Returns only the orders of 14 november 2018
             "id": "a UUID",
             "sandwichId": "the sandwich UUID",
             "name": "Smoske",
-            "breadType": "Boterhammekes",
+            "breadType": "BOTERHAMMEKES",
             "creationDate": "2018-11-14T14:33:24.872",
             "price": 3.5,
             "mobilePhoneNumber": "0487\/123456"
